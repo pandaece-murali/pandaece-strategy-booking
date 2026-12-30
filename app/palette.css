@@ -73,6 +73,46 @@ h3 {
   color: #FFFFFF;
 }
 
+.footer-social-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-city {
+  margin: 0;
+  color: #D0D7E2;
+  font-size: 13px;
+}
+
+.footer-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.footer-social-link:hover {
+  background: var(--blue);
+  border-color: var(--blue);
+  transform: translateY(-1px);
+}
+
 /* Hero: Navy gradient with white text */
 .hero {
   background: linear-gradient(135deg, #0B1B34 0%, #142B57 100%);
@@ -1375,5 +1415,112 @@ h3 {
   }
   50% {
     transform: translateY(-6px);
+  }
+}
+
+/* Mobile-view polish across all sections (<= 767px) */
+@media (max-width: 767px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  .header-inner {
+    height: 64px;
+    padding: 0 16px;
+  }
+
+  .hero {
+    padding: 40px 0 48px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+    min-height: 52px;
+  }
+
+  #ceo .ceo-showcase {
+    padding: 20px 16px;
+    border-radius: 20px;
+    gap: 24px;
+  }
+
+  #ceo .ceo-actions {
+    flex-direction: column;
+  }
+
+  #ceo .ceo-actions .button {
+    width: 100%;
+  }
+
+  .performance-card-content h3 {
+    font-size: 17px !important;
+  }
+
+  /* Industries We Serve: clean readable vertical stack on mobile */
+  .lusion-scroll-track {
+    height: auto !important;
+  }
+
+  .lusion-sticky-stage {
+    position: relative !important;
+    top: auto !important;
+    min-height: auto !important;
+  }
+
+  .lusion-deck {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+    height: auto !important;
+    padding: 16px 0 !important;
+  }
+
+  .lusion-card {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    width: 100% !important;
+    transform: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+  }
+
+  .lusion-bg-arc,
+  .lusion-scroll-hint {
+    display: none !important;
+  }
+
+  #framework .fw-sticky-stage {
+    padding: 48px 0;
+  }
+
+  .contact-quick-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .contact-quick-links .button {
+    width: 100%;
+    min-height: 52px;
+  }
+
+  .simple-confetti-section {
+    padding: 48px 16px 56px;
+  }
+
+  .book-now-top,
+  .book-now-bottom {
+    font-size: 24px;
+    padding: 7px 20px;
+  }
+
+  .site-footer {
+    padding-bottom: 92px;
   }
 }
