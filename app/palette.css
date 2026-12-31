@@ -2027,6 +2027,7 @@ h3 {
   }
 
   .site-footer {
+    padding-right: 0 !important;
     padding-bottom: 108px !important;
     text-align: center;
   }
