@@ -11,6 +11,7 @@ import IndustriesDeck from "./components/industries-deck";
 import ConfettiCanvas from "./components/confetti-canvas";
 import FrameworkScroll from "./components/framework-scroll";
 import AnimatedCtaText from "./components/animated-cta-text";
+import ClientSpotlightCarousel from "./components/client-spotlight-carousel";
 
 const performanceServices = [
   {
@@ -195,6 +196,11 @@ export default function Home() {
                   className="text-link"
                   label="⤓ Save My Contact"
                 />
+              </p>
+              <p className="hero-trust-line">
+                <strong>22+ Years in Digital Marketing</strong> ·{" "}
+                <strong>Google Ads &amp; Meta Ads Specialists</strong> ·{" "}
+                <strong>Full-Funnel CRM &amp; Automation</strong>
               </p>
             </div>
 
@@ -412,6 +418,82 @@ export default function Home() {
         </section>
 
         <MarketingComparison />
+
+        <section className="proof-section" id="results" aria-labelledby="results-heading">
+          <div className="page-wrap">
+            <div className="section-heading centered">
+              <Eyebrow>Results That Speak</Eyebrow>
+              <h2 id="results-heading">
+                Results That <span className="highlight">Speak</span>
+              </h2>
+            </div>
+
+            <ClientSpotlightCarousel
+              items={[
+                {
+                  src: "/clients/tl-academy.jpg",
+                  alt: "TL Academy",
+                  tag: "EdTech",
+                  note: "Enrolment-focused performance campaigns and lead-generation funnels built for consistent student inquiries.",
+                },
+                {
+                  src: "/clients/zoomb-education.png",
+                  alt: "Zoomb Education",
+                  tag: "EdTech",
+                  note: "Targeted Google and Meta acquisition paired with counsellor-ready CRM pipelines and follow-up automation.",
+                },
+                {
+                  src: "/clients/cowrin.png",
+                  alt: "COWRIN",
+                  tag: "Content & Growth",
+                  note: "Intent-led digital strategy combining organic SEO visibility, paid media, and conversion tracking.",
+                },
+                {
+                  src: "/clients/safetrader.webp",
+                  alt: "The SafeTrader",
+                  tag: "FinTech",
+                  note: "Compliant high-intent lead generation with structured audience targeting and measurable acquisition costs.",
+                },
+                {
+                  src: "/clients/trading-minds.png",
+                  alt: "The Trading Minds",
+                  tag: "FinTech",
+                  note: "Full-funnel social and search advertising connected to automated WhatsApp and email nurturing.",
+                },
+                {
+                  src: "/clients/shukfinch.png",
+                  alt: "ShukFinch",
+                  tag: "FinTech",
+                  note: "Data-driven performance marketing focused on qualified leads, transparent reporting, and steady pipeline growth.",
+                },
+                {
+                  src: "/clients/quants-grow.webp",
+                  alt: "Quants Grow",
+                  tag: "FinTech",
+                  note: "Scalable customer acquisition frameworks engineered around tracking, optimization, and clear ROI goals.",
+                },
+                {
+                  src: "/clients/royale-concorde.png",
+                  alt: "Royale Concorde Aviation Academy",
+                  tag: "EdTech",
+                  note: "Admission-driven performance campaigns and automated student enquiry nurturing built for consistent enrolment growth.",
+                },
+                {
+                  src: "/clients/trading-learner.png",
+                  alt: "Trading Learner",
+                  tag: "FinTech · EdTech",
+                  note: "High-intent lead generation and structured nurturing funnels connecting aspiring traders to learning programs.",
+                },
+                {
+                  src: "/clients/mehta-insights.png",
+                  alt: "Mehta Insights",
+                  tag: "FinTech",
+                  note: "Compliant performance marketing and trust-focused lead pipelines designed for research and advisory audiences.",
+                },
+              ]}
+            />
+          </div>
+        </section>
 
         <section className="contact-section" id="contact" aria-labelledby="contact-heading">
           <div className="page-wrap">
