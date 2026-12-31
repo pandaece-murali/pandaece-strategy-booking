@@ -56,15 +56,6 @@ const performanceServices = [
     image: "/services/startup-consulting.svg",
   },
 ];
-const performanceExpertise = [
-  { icon: "🔍", title: "Google Ads" },
-  { icon: "📣", title: "Facebook & Instagram Ads" },
-  { icon: "🎯", title: "Lead Generation" },
-  { icon: "👥", title: "Audience Targeting" },
-  { icon: "⚙️", title: "Campaign Optimization" },
-  { icon: "📊", title: "Conversion Tracking" },
-  { icon: "🔁", title: "Remarketing" },
-];
 const industriesWeServe = [
   {
     name: "FinTech",
@@ -109,38 +100,6 @@ const industriesWeServe = [
       "Qualified buyer leads, site-visit scheduling and CRM-led follow-up for developers and channel partners.",
   },
 ];
-const whyChooseItems = [
-  {
-    number: "01",
-    title: "22+ years of hands-on marketing leadership: strategy backed by real experience",
-    accent: "wc-blue",
-  },
-  {
-    number: "02",
-    title: "Full-funnel accountability: ads, CRM and automation under one roof",
-    accent: "wc-purple",
-  },
-  {
-    number: "03",
-    title: "ROI-first: we optimise for revenue and qualified leads, not vanity metrics",
-    accent: "wc-pink",
-  },
-  {
-    number: "04",
-    title: "Transparent reporting: real-time dashboards and clear monthly reviews",
-    accent: "wc-amber",
-  },
-  {
-    number: "05",
-    title: "Industry-specific playbooks: faster ramp-up and lower testing costs",
-    accent: "wc-green",
-  },
-  {
-    number: "06",
-    title: "Direct founder involvement: strategic oversight on every account",
-    accent: "wc-dark",
-  },
-];
 const navLinks = [
   { label: "Home", href: "#top" },
   { label: "CEO", href: "#ceo" },
@@ -148,20 +107,6 @@ const navLinks = [
   { label: "Industries", href: "#industries" },
   { label: "Framework", href: "#framework" },
   { label: "Contact", href: "#contact" },
-];
-const milestoneConfetti = [
-  ["6%", "18%", "#ff79ad", "-18deg"], ["11%", "47%", "#3f7bf2", "14deg"],
-  ["8%", "81%", "#c2ef34", "-11deg"], ["16%", "91%", "#ffd75b", "21deg"],
-  ["24%", "8%", "#b992f1", "-25deg"], ["27%", "39%", "#ff79ad", "12deg"],
-  ["31%", "68%", "#3f7bf2", "-17deg"], ["37%", "17%", "#ffd75b", "15deg"],
-  ["39%", "90%", "#ff79ad", "-12deg"], ["45%", "52%", "#c2ef34", "24deg"],
-  ["49%", "7%", "#3f7bf2", "-20deg"], ["53%", "29%", "#b992f1", "13deg"],
-  ["57%", "77%", "#ffd75b", "-14deg"], ["62%", "42%", "#ff79ad", "19deg"],
-  ["67%", "94%", "#3f7bf2", "-22deg"], ["72%", "12%", "#c2ef34", "17deg"],
-  ["76%", "59%", "#b992f1", "-10deg"], ["82%", "31%", "#ffd75b", "22deg"],
-  ["87%", "73%", "#ff79ad", "-16deg"], ["92%", "24%", "#3f7bf2", "11deg"],
-  ["95%", "88%", "#c2ef34", "-24deg"], ["20%", "57%", "#3f7bf2", "8deg"],
-  ["34%", "83%", "#b992f1", "-19deg"], ["64%", "4%", "#ffd75b", "16deg"],
 ];
 
 function Eyebrow({ children }: { children: ReactNode }) {
@@ -174,7 +119,15 @@ export default function Home() {
       <header className="site-header">
         <div className="header-inner">
           <a className="brand" href="#top" aria-label="PANDAeCE home">
-            <img className="brand-symbol" src="/pandaece-logo-whatsapp.jpeg" alt="" />
+            <Image
+              className="brand-symbol"
+              src="/pandaece-logo-whatsapp.jpeg"
+              alt="PANDAeCE logo"
+              width={112}
+              height={112}
+              priority
+              unoptimized
+            />
             <span className="brand-wordmark"><span>PANDA</span><span>eCe</span></span>
           </a>
           <nav className="desktop-nav" aria-label="Main navigation">
@@ -396,7 +349,6 @@ export default function Home() {
                       fill
                       sizes="(max-width: 760px) 84vw, 460px"
                       loading="lazy"
-                      unoptimized
                     />
                     <div className="performance-card-shade" aria-hidden="true" />
                     <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
@@ -572,7 +524,15 @@ export default function Home() {
       <footer className="site-footer">
         <div className="page-wrap footer-inner">
           <a className="brand" href="#top" aria-label="PANDAeCE home">
-            <img className="brand-symbol" src="/pandaece-logo-whatsapp.jpeg" alt="" />
+            <Image
+              className="brand-symbol"
+              src="/pandaece-logo-whatsapp.jpeg"
+              alt="PANDAeCE logo"
+              width={112}
+              height={112}
+              priority
+              unoptimized
+            />
             <span className="brand-wordmark"><span>PANDA</span><span>eCe</span></span>
           </a>
           <div className="footer-social-wrap">
@@ -620,7 +580,7 @@ export default function Home() {
               </a>
             </div>
           </div>
-          <span>© 2026 PANDAeCe Pvt Ltd. All rights reserved. · <a href="#top">Privacy Policy</a></span>
+          <span>© 2026 PANDAeCe Pvt Ltd. All rights reserved.</span>
         </div>
       </footer>
       <a

@@ -32,7 +32,6 @@ export default function CeoCard() {
               fill
               sizes="(max-width: 900px) 100vw, 440px"
               loading="lazy"
-              unoptimized
             />
             <div className="ceo-portrait-shade" aria-hidden="true" />
             <div className="ceo-front-copy">

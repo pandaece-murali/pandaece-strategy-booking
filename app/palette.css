@@ -67,6 +67,7 @@ h3 {
 .site-footer {
   background: var(--navy);
   color: #D0D7E2;
+  padding-right: 92px;
 }
 
 .site-footer a:hover {
@@ -630,20 +631,45 @@ h3 {
 .contact-details-card {
   background: var(--surface);
   color: var(--text);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
+  border-top: 4px solid var(--blue);
+  border-radius: 20px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.22);
 }
 
 .contact-details-card h3 {
   color: var(--navy);
 }
 
+.contact-details-list li {
+  background: var(--tint) !important;
+  border: 1.5px solid #D6E4FF !important;
+  border-left: 4px solid var(--blue) !important;
+  border-radius: 14px !important;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease !important;
+}
+
+.contact-details-list li:hover {
+  transform: translateX(4px);
+  border-color: var(--orange) !important;
+  border-left-color: var(--orange) !important;
+  box-shadow: 0 8px 20px rgba(11, 27, 52, 0.1);
+}
+
+.contact-details-list .contact-detail-icon {
+  background: var(--surface) !important;
+  border: 1.5px solid #D6E4FF !important;
+}
+
 .contact-details-card p,
 .contact-details-card a {
-  color: var(--text);
+  color: var(--navy);
+  font-weight: 600;
 }
 
 .contact-details-card small {
-  color: var(--muted);
+  color: var(--blue);
+  font-weight: 700;
 }
 
 /* Ticker ribbon */
@@ -876,6 +902,26 @@ h3 {
 
 #framework .step-card.is-reached .step-number {
   transform: rotate(0deg) scale(1.06);
+}
+
+/* Highlight all 4 Our Approach step headings */
+#framework .step-card h3 {
+  display: inline-block;
+  margin: 0 auto 10px !important;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--tint);
+  color: var(--blue) !important;
+  border-bottom: 3px solid var(--blue);
+  font-size: 17px !important;
+  font-weight: 800 !important;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+#framework .step-card.is-reached h3 {
+  background: var(--navy);
+  color: #FFFFFF !important;
+  border-bottom-color: var(--orange);
 }
 
 #framework .step-card p {
@@ -1276,15 +1322,15 @@ h3 {
 
 .lusion-card h3 {
   margin: 0 !important;
-  color: var(--navy) !important;
-  background: var(--tint);
-  border-bottom: 3px solid var(--blue);
-  padding: 7px 16px;
-  border-radius: 10px;
+  color: #FFFFFF !important;
+  background: var(--navy);
+  border-bottom: 3px solid var(--orange);
+  padding: 7px 18px;
+  border-radius: 999px;
   font-family: var(--font-head) !important;
-  font-size: 20px !important;
+  font-size: 18px !important;
   font-weight: 800 !important;
-  line-height: 1.15 !important;
+  line-height: 1.2 !important;
   letter-spacing: -0.01em;
 }
 
@@ -1428,6 +1474,50 @@ h3 {
   html,
   body {
     overflow-x: clip;
+    font-size: 17px;
+  }
+
+  .hero h1 {
+    font-size: 40px !important;
+    line-height: 1.12 !important;
+  }
+
+  .hero-intro {
+    font-size: 18px !important;
+    line-height: 1.6 !important;
+  }
+
+  h2,
+  .section-heading h2 {
+    font-size: 31px !important;
+    line-height: 1.18 !important;
+  }
+
+  h3 {
+    font-size: 21px !important;
+  }
+
+  .section-heading p,
+  .about-description,
+  .ceo-lead,
+  .performance-card-content p,
+  .lusion-card-desc,
+  .step-card p,
+  .comparison-points p,
+  .contact-details-card p,
+  .contact-details-card a {
+    font-size: 16.5px !important;
+    line-height: 1.6 !important;
+  }
+
+  .button {
+    font-size: 17px !important;
+  }
+
+  .footer-city,
+  .footer-social-link,
+  .site-footer span {
+    font-size: 14px !important;
   }
 
   .header-inner {
@@ -1443,11 +1533,25 @@ h3 {
     display: inline-block;
     max-width: 100%;
     border-radius: 14px;
-    text-align: center;
-    line-height: 1.5;
-    padding: 8px 14px;
-    font-size: 11px;
-    letter-spacing: 0.06em;
+    text-align: left;
+    line-height: 1.45;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    animation: heroEyebrowPulse 2.8s ease-in-out infinite;
+  }
+
+  @keyframes heroEyebrowPulse {
+    0%,
+    100% {
+      transform: translateY(0);
+      box-shadow: 0 6px 18px rgba(255, 107, 44, 0.32);
+    }
+    50% {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(255, 107, 44, 0.52);
+    }
   }
 
   .hero-actions {
@@ -1537,7 +1641,13 @@ h3 {
   }
 
   .site-footer {
-    padding-bottom: 92px;
+    padding-bottom: 108px !important;
+    text-align: center;
+  }
+
+  .site-footer .footer-inner {
+    align-items: center !important;
+    text-align: center !important;
   }
 
   /* Show colorful animated glow on PANDAeCe word in #contact on mobile */
