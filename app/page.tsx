@@ -490,6 +490,48 @@ export default function Home() {
                   tag: "FinTech",
                   note: "Compliant performance marketing and trust-focused lead pipelines designed for research and advisory audiences.",
                 },
+                {
+                  src: "/clients/call-fx.png",
+                  alt: "Call Fx",
+                  tag: "FinTech",
+                  note: "Targeted international performance campaigns and CRM-driven lead nurturing built for trading audiences.",
+                },
+                {
+                  src: "/clients/hub-of-mentors.jpg",
+                  alt: "Hub of Mentors",
+                  tag: "EdTech",
+                  note: "Enrolment-driven digital campaigns and automated student follow-up funnels connecting learners with mentors.",
+                },
+                {
+                  src: "/clients/elevate-training.jpg",
+                  alt: "Elevate Training & Consulting Services",
+                  tag: "EdTech · Consulting",
+                  note: "Performance-driven lead generation and structured CRM pipelines designed for training and consulting growth.",
+                },
+                {
+                  src: "/clients/aasd.png",
+                  alt: "AASD",
+                  tag: "Digital Outreach",
+                  note: "Strategic digital communication, audience reach campaigns, and structured engagement workflows.",
+                },
+                {
+                  src: "/clients/divine-overseas.png",
+                  alt: "Divine Overseas Education & Immigration",
+                  tag: "EdTech · Overseas",
+                  note: "Targeted student acquisition campaigns and counsellor-ready CRM pipelines for study-abroad enquiries.",
+                },
+                {
+                  src: "/clients/little-millennium.jpg",
+                  alt: "Little Millennium",
+                  tag: "EdTech · Preschool",
+                  note: "Local admission campaigns and automated parent enquiry follow-ups designed to drive consistent preschool enrolments.",
+                },
+                {
+                  src: "/clients/bachpan.jpg",
+                  alt: "Bachpan",
+                  tag: "EdTech · Preschool",
+                  note: "Targeted local lead generation and admission-focused nurturing flows built for preschool growth.",
+                },
               ]}
             />
           </div>
