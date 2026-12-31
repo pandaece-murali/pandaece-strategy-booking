@@ -38,11 +38,7 @@ export default function ClientSpotlightCarousel({
   }
 
   return (
-    <div
-      className="client-spotlight"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-    >
+    <div className="client-spotlight">
       <p className="client-spotlight-name">{active.alt}</p>
 
       <div className="client-spotlight-stage" role="tablist" aria-label="Client logos">
@@ -73,6 +69,8 @@ export default function ClientSpotlightCarousel({
                 } as React.CSSProperties
               }
               onClick={() => setActiveIndex(index)}
+              onMouseEnter={() => setPaused(true)}
+              onMouseLeave={() => setPaused(false)}
             >
               <img
                 src={item.src}
@@ -85,7 +83,13 @@ export default function ClientSpotlightCarousel({
         })}
       </div>
 
-      <article className="client-spotlight-card" key={active.alt} aria-live="polite">
+      <article
+        className="client-spotlight-card"
+        key={active.alt}
+        aria-live="polite"
+        onMouseEnter={() => setPaused(true)}
+        onMouseLeave={() => setPaused(false)}
+      >
         <div className="client-spotlight-card-head">
           <strong>{active.alt}</strong>
           <span className="client-spotlight-tag">{active.tag}</span>

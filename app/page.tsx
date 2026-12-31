@@ -428,6 +428,21 @@ export default function Home() {
               </h2>
             </div>
 
+            <div className="proof-stats-grid">
+              <article className="proof-stat-card">
+                <strong>50+</strong>
+                <span>Brands Served</span>
+              </article>
+              <article className="proof-stat-card">
+                <strong>₹5 Cr+</strong>
+                <span>Ad Spend Managed</span>
+              </article>
+              <article className="proof-stat-card">
+                <strong>35%</strong>
+                <span>Avg. Reduction in CPL</span>
+              </article>
+            </div>
+
             <ClientSpotlightCarousel
               items={[
                 {
