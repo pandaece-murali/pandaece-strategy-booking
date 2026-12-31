@@ -184,7 +184,9 @@ export default function Home() {
           </nav>
           <a
             className="button button-dark header-cta"
-            href="#contact"
+            href="https://crm.pandaece.com/widget/booking/iqNFYS5xEbr5KKALdpDJ"
+            target="_blank"
+            rel="noreferrer"
           >
             Book a Strategy Call
           </a>
@@ -207,7 +209,10 @@ export default function Home() {
         <section className="hero">
           <div className="hero-grid page-wrap">
             <div className="hero-copy">
-              <Eyebrow>PERFORMANCE MARKETING · CRM · MARKETING AUTOMATION</Eyebrow>
+              <Eyebrow>
+                PERFORMANCE MARKETING · CRM ·{" "}
+                <span style={{ whiteSpace: "nowrap" }}>MARKETING AUTOMATION</span>
+              </Eyebrow>
               <h1>
                 Turn Ad Spend into <span>Predictable Revenue.</span>
               </h1>
@@ -215,7 +220,12 @@ export default function Home() {
                 PANDAeCe helps FinTech, EdTech, Healthcare, Hospitality, Beauty &amp; Wellness and Real Estate brands grow through data-driven Google Ads, Meta Ads, SEO, CRM and Marketing Automation. One accountable partner, from first click to closed deal.
               </p>
               <div className="hero-actions">
-                <a className="button button-lime" href="#contact">
+                <a
+                  className="button button-lime"
+                  href="https://crm.pandaece.com/widget/booking/iqNFYS5xEbr5KKALdpDJ"
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   Book a Free Strategy Call
                 </a>
                 <a
@@ -329,7 +339,16 @@ export default function Home() {
               </p>
 
               <p className="about-description">
-                With over 22 years in digital marketing and eCommerce enablement, I help businesses turn marketing into a measurable growth engine. My experience covers performance advertising on Google and Meta, SEO, onboarding sellers onto Amazon and other marketplaces, marketing automation, and all-in-one CRM rollouts. I also advise startups on go-to-market strategy and scalable customer acquisition.
+                With over <strong className="bio-highlight">22 years</strong> in{" "}
+                <strong className="bio-highlight">digital marketing and eCommerce enablement</strong>, I help businesses turn marketing into a{" "}
+                <strong className="bio-highlight">measurable growth engine</strong>. My experience covers performance advertising on{" "}
+                <strong className="bio-highlight">Google and Meta</strong>,{" "}
+                <strong className="bio-highlight">SEO</strong>, onboarding sellers onto{" "}
+                <strong className="bio-highlight">Amazon and other marketplaces</strong>,{" "}
+                <strong className="bio-highlight">marketing automation</strong>, and{" "}
+                <strong className="bio-highlight">all-in-one CRM rollouts</strong>. I also advise startups on{" "}
+                <strong className="bio-highlight">go-to-market strategy</strong> and{" "}
+                <strong className="bio-highlight">scalable customer acquisition</strong>.
               </p>
               <p className="ceo-lead" style={{ marginTop: "16px", fontWeight: 700 }}>
                 At PANDAeCe, we don&apos;t sell clicks. We build revenue systems.

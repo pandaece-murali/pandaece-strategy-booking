@@ -41,12 +41,12 @@ h3 {
   color: var(--navy);
 }
 
-.site-header .brand-wordmark {
-  color: var(--navy);
+.site-header .brand-wordmark span:first-child {
+  color: var(--blue);
 }
 
 .site-header .brand-wordmark span:last-child {
-  color: var(--blue);
+  color: var(--orange);
 }
 
 .site-header .desktop-nav {
@@ -288,6 +288,11 @@ h3 {
   color: #D0D7E2;
   line-height: 1.7;
   margin-bottom: 18px;
+}
+
+#ceo .bio-highlight {
+  color: var(--orange);
+  font-weight: 700;
 }
 
 #ceo .ceo-leadership p[style] {
@@ -1434,6 +1439,17 @@ h3 {
     padding: 40px 0 48px;
   }
 
+  .hero .eyebrow {
+    display: inline-block;
+    max-width: 100%;
+    border-radius: 14px;
+    text-align: center;
+    line-height: 1.5;
+    padding: 8px 14px;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+  }
+
   .hero-actions {
     flex-direction: column;
     align-items: stretch;
@@ -1522,5 +1538,40 @@ h3 {
 
   .site-footer {
     padding-bottom: 92px;
+  }
+
+  /* Show colorful animated glow on PANDAeCe word in #contact on mobile */
+  #contact .glow-word-lit {
+    opacity: 1 !important;
+    background: linear-gradient(
+      90deg,
+      var(--orange) 0%,
+      var(--blue) 38%,
+      var(--green) 72%,
+      var(--tint) 100%
+    ) !important;
+    background-size: 200% 100% !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    animation: mobileGlowSweep 4s ease-in-out infinite alternate;
+  }
+
+  #contact .glow-word-ambient {
+    opacity: 0.65 !important;
+    background: radial-gradient(
+      220px circle at 50% 50%,
+      rgba(30, 94, 255, 0.28),
+      rgba(255, 107, 44, 0.16) 50%,
+      transparent 75%
+    ) !important;
+  }
+}
+
+@keyframes mobileGlowSweep {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
   }
 }

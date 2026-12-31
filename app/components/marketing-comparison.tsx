@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type ComparisonMode = "traditional" | "pandaece";
 
@@ -20,11 +20,12 @@ const comparisonContent = {
   },
   traditional: {
     points: [
-      ["✕", "Wasted Ad Budget"],
-      ["✕", "Low-Quality Leads"],
-      ["✕", "Poor Conversions"],
-      ["✕", "Manual Follow-ups"],
-      ["✕", "Limited Insights"],
+      ["✕", "Junior account managers with no senior strategic oversight"],
+      ["✕", "Disconnected vendors: ads, CRM and automation don't talk"],
+      ["✕", "Chasing vanity metrics like clicks and impressions over ROI"],
+      ["✕", "Vague monthly PDFs with no real-time pipeline visibility"],
+      ["✕", "Generic templates that waste budget on trial and error"],
+      ["✕", "No founder involvement once the contract is signed"],
     ],
     illustrationTitle: "Traditional",
     illustrationDescription: "Without the right strategy",
@@ -35,23 +36,42 @@ const comparisonContent = {
 export default function MarketingComparison() {
   const [mode, setMode] = useState<ComparisonMode>("traditional");
   const [celebrating, setCelebrating] = useState(false);
+  const hasTriggeredRef = useRef(false);
+  const sectionRef = useRef<HTMLElement>(null);
   const content = comparisonContent[mode];
 
   useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+
+    let switchTimer: number | undefined;
     let celebrationTimer: number | undefined;
-    const switchTimer = window.setTimeout(() => {
-      setMode("pandaece");
-      setCelebrating(true);
-      celebrationTimer = window.setTimeout(() => setCelebrating(false), 1500);
-    }, 5000);
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && !hasTriggeredRef.current) {
+          hasTriggeredRef.current = true;
+          observer.disconnect();
+          switchTimer = window.setTimeout(() => {
+            setMode("pandaece");
+            setCelebrating(true);
+            celebrationTimer = window.setTimeout(() => setCelebrating(false), 1500);
+          }, 5000);
+        }
+      },
+      { threshold: 0.05 }
+    );
+
+    observer.observe(el);
     return () => {
-      window.clearTimeout(switchTimer);
+      observer.disconnect();
+      if (switchTimer !== undefined) window.clearTimeout(switchTimer);
       if (celebrationTimer !== undefined) window.clearTimeout(celebrationTimer);
     };
   }, []);
 
   return (
-    <section className="comparison-section" aria-labelledby="comparison-heading">
+    <section ref={sectionRef} className="comparison-section" aria-labelledby="comparison-heading">
       {celebrating && <div className="comparison-confetti" aria-hidden="true">{Array.from({ length: 16 }, (_, index) => <span key={index} />)}</div>}
       <div className="page-wrap">
         <header className="comparison-header">
